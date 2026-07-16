@@ -18,6 +18,7 @@ hn = -h + r .* sin(beta);       % Total head at drainage-hole centres (H=y, zero
 
 H1 = 27;                       % Reference total head (equal to surface head)
 gamma_w = 1.0e4;                % Unit weight of water (N/m^3)
+k_s = 1e-6;
 
 %% ===================== Conformal mapping parameters =====================
 N_keci = 80;                   % Radial (xi) discretisation points

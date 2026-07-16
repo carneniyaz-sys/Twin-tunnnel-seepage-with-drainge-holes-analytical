@@ -13,6 +13,7 @@ clc; clear; close all;
 
 %% ===================== Geometry and hydraulic parameters in 0x1y1 coordinate system =====================
 r1 = 6.2; h1 = 33.2; N1 = 5; D1 = [0.5, 0.5, 0.5, 0.5, 0.5];
+k_s = 1e-6;
 beta_1i = [45, 67.5, 90, 112.5, 135] ./ 180 .* pi;
 [beta_1i, sort_idx1] = sort(beta_1i); D1 = D1(sort_idx1);
 hn1 = -h1 + r1 .* sin(beta_1i);
